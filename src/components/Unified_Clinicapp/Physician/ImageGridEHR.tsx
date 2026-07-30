@@ -6,11 +6,11 @@ const ImageGridEHR = () => {
       <div className="px-[40px] md:px-[60px] xl:px-[160px]">
         
         {/* Grid Container with tight spacing */}
-        <div className="grid grid-cols-1 lg:grid-cols-13 gap-3">
+        <div className="grid grid-cols-1 md:grid-cols-13 gap-3">
           
           {/* First Row - Left Column (Doctor with Laptop) */}
-          <div className="lg:col-span-8">
-            <div className="relative h-48 md:h-56 lg:h-[240px] rounded-md overflow-hidden shadow-sm group">
+          <div className="md:col-span-8">
+            <div className="relative h-48 md:h-[240px] rounded-md overflow-hidden shadow-sm group">
               <img  
                 src="/EHRIcons/ImageDoctor.webp"
                 alt="Doctor working on laptop"
@@ -21,8 +21,8 @@ const ImageGridEHR = () => {
           </div>
 
           {/* First Row - Right Column ("For Clinicians" Card) */}
-          <div className="lg:col-span-5">
-            <div className="relative rounded-md bg-[#FFFFFF] border border-[#56644A] h-full min-h-[180px] lg:h-[240px] p-5 md:p-6 flex flex-col justify-center shadow-sm">
+          <div className="md:col-span-5">
+            <div className="relative rounded-md bg-[#FFFFFF] border border-[#56644A] h-full min-h-[180px] md:h-[240px] p-5 md:p-6 flex flex-col justify-center shadow-sm">
               <div>
                 <H3 className="text-gray-900 inline-block pb-1.5 border-b border-gray-400 w-full max-w-[200px]">
                   For Clinicians
@@ -37,8 +37,8 @@ const ImageGridEHR = () => {
           </div>
 
           {/* Second Row - Left Column (Reduces Administrative Burden) */}
-          <div className="lg:col-span-5">
-            <div className="relative h-48 md:h-56 lg:h-[220px] bg-[#00AA72] rounded-md overflow-hidden shadow-sm p-5 md:p-6 flex flex-col justify-between">
+          <div className="md:col-span-5">
+            <div className="relative h-48 md:h-[220px] bg-[#00AA72] rounded-md overflow-hidden shadow-sm p-5 md:p-6 flex flex-col justify-between">
               <div className="flex justify-center items-center">
                 <img src="/ReduceAdmin.svg" alt="reduce" className="w-10 h-10 md:w-20 md:h-20" />
               </div>
@@ -55,8 +55,8 @@ const ImageGridEHR = () => {
           </div>
 
           {/* Second Row - Right Column (Supports Smarter Decisions) */}
-          <div className="lg:col-span-8">
-            <div className="relative h-48 md:h-56 lg:h-[220px] bg-[#D3D3D3] flex flex-row rounded-md overflow-hidden shadow-sm group">
+          <div className="md:col-span-8">
+            <div className="relative h-48 md:h-[220px] bg-[#D3D3D3] flex flex-row rounded-md overflow-hidden shadow-sm group">
               {/* Text overlay */}
               <div className="absolute bottom-5 left-5 md:left-6 z-10 pr-6">
                 <H3 className=" text-black mb-1 max-w-[400px]">
@@ -70,7 +70,7 @@ const ImageGridEHR = () => {
               <img
                 src="/EHRIcons/LadyDoctor.webp"
                 alt="Female doctor with laptop"
-                className="w-full hidden md:block h-full absolute -bottom-4 px-12 md:-right-12 lg:-right-48 object-contain scale-105 transition-transform duration-500 group-hover:scale-110"
+                className="w-full hidden md:block h-full absolute -bottom-4 px-12 md:-right-30 lg:-right-48 object-contain scale-105 transition-transform duration-500 group-hover:scale-110"
               />
             </div>
           </div>

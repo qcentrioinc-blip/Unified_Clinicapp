@@ -1,4 +1,4 @@
-import { H2 } from "../../../styles/Typography";
+import { H2, H4, P } from "../../../styles/Typography";
 
 const pillars = [
   {
@@ -23,45 +23,43 @@ const pillars = [
 
 const Pillar = () => {
   return (
-    <section className="bg-white py-4">
-      <div className="px-[40px] md:px-[60px] xl:px-[160px]">
+    <section className="bg-white py-10">
+      <div className="px-10 md:px-15 xl:px-40">
         {/* Heading */}
         <div className="max-w-2xl mb-14">
-          <H2 className="text-[#2B2B2B]   uppercase leading-tight">
+          <H2 className="uppercase leading-tight">
             Our Four Pillars of Unified Practice Management
           </H2>
         </div>
 
         {/* Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-0">
           {pillars.map((pillar, index) => (
             <div
               key={index}
-              className={`relative pt-8 ${
-                index !== 2
-                  ? "lg:border-r lg:border-[#BFE8D8] lg:pr-10"
+              className={`relative w-full pt-8 md:px-6 lg:px-8 xl:px-10 ${
+                index !== 0
+                  ? "md:border-l md:border-solid md:border-[#00AA72]"
                   : ""
-              } ${
-                index !== 0 ? "lg:pl-10" : "lg:pr-10"
               }`}
             >
               {/* Top Green Line */}
-              <div className="absolute top-0 left-0 w-[80%] h-[5px] bg-[#00AA72]" />
+              <div className="absolute top-0 left-0 md:left-6 lg:left-8 xl:left-10 h-1 w-[78%] bg-[#00AA72]" />
 
               {/* Icon */}
               <div className="mb-8">
-                <img src={pillar.image} alt={pillar.title} className="w-16 h-16" />
+                <img src={pillar.image} alt={pillar.title} className="w-10 h-10" />
               </div>
 
               {/* Title */}
-              <h3 className="text-[#2B2B2B] text-[20px] font-semibold leading-tight mb-5">
+              <H4 className=" mb-5">
                 {pillar.title}
-              </h3>
+              </H4>
 
               {/* Description */}
-              <p className="text-[#555] text-base leading-7 max-w-sm">
+              <P className="max-w-xs">
                 {pillar.description}
-              </p>
+              </P>
             </div>
           ))}
         </div>

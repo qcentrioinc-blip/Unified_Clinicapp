@@ -1,25 +1,30 @@
-import { H2, P } from "../../../styles/Typography";
+import { H3, H4, P } from "../../../styles/Typography";
 
 const NewSection = () => {
   return (
-    <section className="bg-white py-6 ">
+    <section className="bg-white py-10 ">
       <div className="px-[40px] md:px-[60px] xl:px-[160px]">
         {/* Top Border */}
         <div className="  ">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
             {/* Left Content */}
             <div>
-              <H2 className=" font-bold leading-tight text-[#111827] mb-6">
+              <H3 className=" font-bold leading-tight text-[#111827] mb-6">
                 Navigating Digital Excellence with AI, Cloud Solutions, and
                 Strategic Innovation
-              </H2>
+              </H3>
 
-              <div className="space-y-5 text-gray-600 text-base leading-8">
+              <div className="text-gray-900">
                 <P>
                   Qcentrio is one of the leaders in developing new technologies
                   in the IT industry—artificial intelligence and machine
                   learning, advanced cloud solutions, and strategic advisory
                   services. Our collective objective toward unending innovation
+                  propels our mission to convey avant-garde, pragmatic solutions
+                  that do more than satisfy and often exceed our clients'
+                  needs.
+
+                  Our collective objective toward unending innovation
                   propels our mission to convey avant-garde, pragmatic solutions
                   that do more than satisfy and often exceed our clients'
                   needs.
@@ -31,30 +36,30 @@ const NewSection = () => {
 
             {/* Right Content */}
             <div className="flex flex-col">
-              <p className="text-gray-700 text-base leading-8 mb-4">
+              <P className="text-gray-700 mb-4">
                 In a changing world with the initiatives of digitization,
                 Qcentrio is your partner on the way to the{" "}
                 <span className="text-[#00AA72] font-semibold">
                   digital zenith through AI, cloud technologies, and inventive
                   solutions strategically.
                 </span>
-              </p>
+              </P>
 
               {/* Highlight Box */}
-              <div className="bg-[#DDF6EE] rounded-md px-6 py-7 mb-4">
-                <h3 className="text-[#00AA72] text-xl font-semibold">
+              <div className="bg-[#DDF6EE] rounded-md px-6 py-4 mb-4">
+                <H4 className="text-[#00AA72]">
                   Recognized as a leader in the global marketplace
-                </h3>
+                </H4>
               </div>
 
-              <p className="text-gray-600 text-base leading-8 mb-8">
+              <P className="text-gray-600 mb-4">
                 Qcentrio doesn't just respond to the digital era; we actively
                 shape it, ensuring that our partners are market participants and
                 leaders.
-              </p>
+              </P>
 
               <div>
-                <button className="bg-[#00AA72] hover:bg-[#009765] transition-colors duration-300 text-white font-medium px-8 py-3 rounded-md">
+                <button className="bg-[#00AA72] hover:bg-[#009765] transition-colors duration-300 text-white font-light font-quadran px-4 py-2 rounded-md">
                   About Us
                 </button>
               </div>

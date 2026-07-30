@@ -1,22 +1,20 @@
-import InfoWithImage from "../Receptionist/InfoWithImage"
+import InfoWithImage from "./InfoWithImage"
  
 import Counter from "./Counter"
-// import FeatureHighlights from "./FeatureHighlights"
 import HeroSec from "./HeroSec"
-// import InformationGrid from "./InformationGrid"
-// import MedicalFeature from "./MedicalFeature"
+import Pillar from "./Pillar"
+import SectorGlobeGrid from "./SectorGlobeGrid"
+import NewSection from "./NewSection"
 
 export const Nurse = () => {
   return (
     <div>
         
         <HeroSec/>
-        {/* <Pillar/> */}
+        <Pillar/>
        <InfoWithImage/>
-        {/* <FeatureHighlights/>
-        <MedicalFeature /> */}
-        {/* <InformationGrid/> */}
-        {/* <ImageShowcaseSection/> */}
+       <SectorGlobeGrid/>
+       <NewSection/>
         <Counter/>
         
     </div>

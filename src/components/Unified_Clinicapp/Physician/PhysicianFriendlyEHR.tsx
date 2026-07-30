@@ -91,13 +91,13 @@ const PhysicianFriendlyEHR = () => {
           initial="hidden"
           animate={isInView ? "visible" : "hidden"}
           variants={gridVariants}
-          className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center"
+          className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center"
         >
           
           {/* Column 1: Heading and Action Button */}
           <motion.div 
             variants={itemVariants}
-            className="flex flex-col items-start justify-center pr-0 lg:pr-6"
+            className="flex flex-col items-start justify-center pr-0 md:pr-6"
           >
             <H2 className="mb-6 text-[#009565] overflow-hidden">
               <motion.span

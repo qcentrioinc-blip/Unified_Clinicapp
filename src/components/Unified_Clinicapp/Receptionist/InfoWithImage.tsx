@@ -1,12 +1,12 @@
 import { motion } from "framer-motion";
-import { H2, H4, P } from "../../../styles/Typography";
+import { H2, H3, P } from "../../../styles/Typography";
 
 const InfoWithImage = () => {
   const easeOut = [0.4, 0, 0.2, 1] as const;
 
   return (
-    <section className="bg-[#f4fbfa]  py-4 overflow-hidden">
-      <div className="px-[40px] md:px-[60px] xl:px-[160px]">
+    <section className="bg-[#F7FFEC]  py-10 overflow-hidden">
+      <div className="px-10 md:px-15 xl:px-40">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-stretch">
           {/* LEFT COLUMN */}
           <div className="flex flex-col h-full">
@@ -22,7 +22,7 @@ const InfoWithImage = () => {
                 Essential Front-Desk Tools
               </H2>
 
-              <P className="text-[#141414] max-w-lg">
+              <P className="text-[#141414] max-w-md">
                 Access the integrated tools you need daily to manage patient
                 interactions and support clinical staff efficiently.
               </P>
@@ -41,7 +41,7 @@ const InfoWithImage = () => {
                   },
                 },
               }}
-              className="flex flex-col gap-6 flex-1"
+              className="flex flex-col gap-5 md:gap-6 flex-1"
             >
               {/* Card 1 */}
               <motion.div
@@ -56,12 +56,12 @@ const InfoWithImage = () => {
                     },
                   },
                 }}
-                className="bg-white rounded-3xl shadow-lg p-8 flex justify-between items-start min-h-[180px]"
+                className="bg-white rounded-3xl shadow-lg p-6 md:p-7 lg:p-8 flex justify-between items-center min-h-37.5 md:min-h-41.25 lg:min-h-45"
               >
-                <div className="pr-6">
-                  <H4 className="text-gray-900 mb-4">
+                <div className="pr-6 flex-1 self-center">
+                  <H3 className="text-[#00AA72] mb-4">
                     Self Check-In Kiosk
-                  </H4>
+                  </H3>
 
                   <P className="text-[#141414] text-sm max-w-sm">
                     Enable patients to check themselves in via a tablet or
@@ -87,12 +87,12 @@ const InfoWithImage = () => {
                     },
                   },
                 }}
-                className="bg-white rounded-3xl shadow-lg p-8 flex justify-between items-start min-h-[180px]"
+                className="bg-white rounded-3xl shadow-lg p-6 md:p-7 lg:p-8 flex justify-between items-center min-h-37.5 md:min-h-41.25 lg:min-h-45"
               >
-                <div className="pr-6">
-                  <H4 className="text-gray-900 mb-4">
+                <div className="pr-6 flex-1 self-center">
+                  <H3 className="text-[#00AA72] mb-4">
                     Digital Consent Capture
-                  </H4>
+                  </H3>
 
                   <P className="text-[#141414] text-sm max-w-sm">
                     Collect patient signatures and forms electronically with
@@ -116,11 +116,11 @@ const InfoWithImage = () => {
             transition={{ duration: 0.8, ease: easeOut }}
             className="h-full"
           >
-            <div className="h-full rounded-br-[5rem] overflow-hidden">
+            <div className="h-full rounded-br-[3.5rem] md:rounded-br-[4rem] lg:rounded-br-[5rem] overflow-hidden">
               <img
                 src="/EHR-PMS/Receptionist/img1.webp"
                 alt="Reception"
-                className="w-full h-full object-cover min-h-[560px] lg:min-h-full"
+                className="w-full h-full object-cover min-h-80 md:min-h-105 lg:min-h-full"
               />
             </div>
           </motion.div>

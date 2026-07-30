@@ -18,30 +18,10 @@ const Clinic = () => {
       <Testimonial />
       <Benefits />
 
-       
-      {/* <div className="relative">
-         <img
-          src="/ClinicApp/GreenCircle.png"
-          alt="Decoration"
-          className="
-            absolute
-            top-[750px]
-            right-0
-            w-[200px] md:w-[300px]
-            z-10
-            pointer-events-none
-          "
-        /> */}
-
         <Advantage />
 
-        {/* ✅ FLOATING IMAGE */}
        <GridSecClinic/>
-        <HWD />
-      {/* </div> */}
-
-      {/* <FaqSection /> */}
-      
+        <HWD />      
     </div>
   );
 };

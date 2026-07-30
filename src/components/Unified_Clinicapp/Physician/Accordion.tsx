@@ -53,7 +53,7 @@ const Accordion = () => {
       
  
         {/* Content */}
-        <div className="grid grid-cols-1 lg:grid-cols-[35%_65%] gap-4 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-[35%_65%] gap-4 items-start">
           {/* Tabs */}
           <motion.ul
             ref={leftRef}
@@ -133,7 +133,7 @@ const Accordion = () => {
                                 border-gray-200
                                 shadow-lg
                                 object-contain
-                                lg:hidden
+                                md:hidden
                               "
                             />
                           </motion.div>
@@ -154,7 +154,7 @@ const Accordion = () => {
           {/* Desktop Image */}
           <motion.div
             key={activeTab.id}
-            className="relative hidden lg:block w-full overflow-hidden rounded-xl"
+            className="relative hidden md:block w-full overflow-hidden rounded-xl"
             style={{ height: leftHeight ?? "auto" }}
             initial={{ opacity: 0, scale: 1 }}
             animate={{ opacity: 1, scale: 1 }}

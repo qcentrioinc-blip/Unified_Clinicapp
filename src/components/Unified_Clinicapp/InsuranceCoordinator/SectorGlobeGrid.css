@@ -1,0 +1,190 @@
+/* Pure CSS 3D dotted sphere — adapted from iamlark / web.dev pattern */
+
+.sphere-main-wrapper {
+  --sphere-radius: min(36vw, 220px);
+  --dot-size: 4px;
+  display: flex;
+  position: relative;
+  transform-style: preserve-3d;
+  perspective: 480px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: var(--sphere-radius);
+  min-height: var(--sphere-radius);
+}
+
+@media (min-width: 768px) {
+  .sphere-main-wrapper {
+    --sphere-radius: 260px;
+    --dot-size: 5px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .sphere-main-wrapper {
+    --sphere-radius: 280px;
+  }
+}
+
+.sphere-wrapper {
+  transform-style: preserve-3d;
+  width: var(--sphere-radius);
+  height: var(--sphere-radius);
+  position: relative;
+  animation: sphere-rotate3d 5s linear infinite;
+}
+
+.sphere-wrapper .plane {
+  position: absolute;
+  transform-style: preserve-3d;
+  inset: 0;
+}
+
+.sphere-wrapper .spoke {
+  transform-origin: 0 0;
+  transform-style: preserve-3d;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  height: calc(var(--sphere-radius) / 2);
+  width: 0;
+}
+
+.sphere-wrapper .dot {
+  position: absolute;
+  width: var(--dot-size);
+  height: var(--dot-size);
+  border-radius: 50%;
+  background: #1a1a1a;
+  left: calc(var(--dot-size) / -2);
+  top: 100%;
+  transform: rotateX(90deg);
+  animation: sphere-pulsate 0.9s infinite alternate both;
+}
+
+/* Accent green dots (ring highlight like reference) */
+.sphere-wrapper .spoke-8 .dot,
+.sphere-wrapper .spoke-9 .dot,
+.sphere-wrapper .spoke-10 .dot,
+.sphere-wrapper .spoke-15 .dot,
+.sphere-wrapper .spoke-16 .dot,
+.sphere-wrapper .spoke-17 .dot,
+.sphere-wrapper .spoke-21 .dot,
+.sphere-wrapper .spoke-22 .dot,
+.sphere-wrapper .spoke-27 .dot,
+.sphere-wrapper .spoke-28 .dot {
+  background-color: #00aa72;
+}
+
+/* Plane rotations — 12 planes across 180° */
+.sphere-wrapper .plane-1 { transform: rotateY(0deg); }
+.sphere-wrapper .plane-2 { transform: rotateY(15deg); }
+.sphere-wrapper .plane-3 { transform: rotateY(30deg); }
+.sphere-wrapper .plane-4 { transform: rotateY(45deg); }
+.sphere-wrapper .plane-5 { transform: rotateY(60deg); }
+.sphere-wrapper .plane-6 { transform: rotateY(75deg); }
+.sphere-wrapper .plane-7 { transform: rotateY(90deg); }
+.sphere-wrapper .plane-8 { transform: rotateY(105deg); }
+.sphere-wrapper .plane-9 { transform: rotateY(120deg); }
+.sphere-wrapper .plane-10 { transform: rotateY(135deg); }
+.sphere-wrapper .plane-11 { transform: rotateY(150deg); }
+.sphere-wrapper .plane-12 { transform: rotateY(165deg); }
+
+/* Spoke rotations — 36 spokes around 360° */
+.sphere-wrapper .spoke-1 { transform: rotateZ(0deg); }
+.sphere-wrapper .spoke-2 { transform: rotateZ(10deg); }
+.sphere-wrapper .spoke-3 { transform: rotateZ(20deg); }
+.sphere-wrapper .spoke-4 { transform: rotateZ(30deg); }
+.sphere-wrapper .spoke-5 { transform: rotateZ(40deg); }
+.sphere-wrapper .spoke-6 { transform: rotateZ(50deg); }
+.sphere-wrapper .spoke-7 { transform: rotateZ(60deg); }
+.sphere-wrapper .spoke-8 { transform: rotateZ(70deg); }
+.sphere-wrapper .spoke-9 { transform: rotateZ(80deg); }
+.sphere-wrapper .spoke-10 { transform: rotateZ(90deg); }
+.sphere-wrapper .spoke-11 { transform: rotateZ(100deg); }
+.sphere-wrapper .spoke-12 { transform: rotateZ(110deg); }
+.sphere-wrapper .spoke-13 { transform: rotateZ(120deg); }
+.sphere-wrapper .spoke-14 { transform: rotateZ(130deg); }
+.sphere-wrapper .spoke-15 { transform: rotateZ(140deg); }
+.sphere-wrapper .spoke-16 { transform: rotateZ(150deg); }
+.sphere-wrapper .spoke-17 { transform: rotateZ(160deg); }
+.sphere-wrapper .spoke-18 { transform: rotateZ(170deg); }
+.sphere-wrapper .spoke-19 { transform: rotateZ(180deg); }
+.sphere-wrapper .spoke-20 { transform: rotateZ(190deg); }
+.sphere-wrapper .spoke-21 { transform: rotateZ(200deg); }
+.sphere-wrapper .spoke-22 { transform: rotateZ(210deg); }
+.sphere-wrapper .spoke-23 { transform: rotateZ(220deg); }
+.sphere-wrapper .spoke-24 { transform: rotateZ(230deg); }
+.sphere-wrapper .spoke-25 { transform: rotateZ(240deg); }
+.sphere-wrapper .spoke-26 { transform: rotateZ(250deg); }
+.sphere-wrapper .spoke-27 { transform: rotateZ(260deg); }
+.sphere-wrapper .spoke-28 { transform: rotateZ(270deg); }
+.sphere-wrapper .spoke-29 { transform: rotateZ(280deg); }
+.sphere-wrapper .spoke-30 { transform: rotateZ(290deg); }
+.sphere-wrapper .spoke-31 { transform: rotateZ(300deg); }
+.sphere-wrapper .spoke-32 { transform: rotateZ(310deg); }
+.sphere-wrapper .spoke-33 { transform: rotateZ(320deg); }
+.sphere-wrapper .spoke-34 { transform: rotateZ(330deg); }
+.sphere-wrapper .spoke-35 { transform: rotateZ(340deg); }
+.sphere-wrapper .spoke-36 { transform: rotateZ(350deg); }
+
+/* Staggered pulse delays */
+.sphere-wrapper .spoke-1 .dot { animation-delay: 0s; }
+.sphere-wrapper .spoke-2 .dot { animation-delay: 0.05s; }
+.sphere-wrapper .spoke-3 .dot { animation-delay: 0.1s; }
+.sphere-wrapper .spoke-4 .dot { animation-delay: 0.15s; }
+.sphere-wrapper .spoke-5 .dot { animation-delay: 0.2s; }
+.sphere-wrapper .spoke-6 .dot { animation-delay: 0.25s; }
+.sphere-wrapper .spoke-7 .dot { animation-delay: 0.3s; }
+.sphere-wrapper .spoke-8 .dot { animation-delay: 0.35s; }
+.sphere-wrapper .spoke-9 .dot { animation-delay: 0.4s; }
+.sphere-wrapper .spoke-10 .dot { animation-delay: 0.45s; }
+.sphere-wrapper .spoke-11 .dot { animation-delay: 0.5s; }
+.sphere-wrapper .spoke-12 .dot { animation-delay: 0.55s; }
+.sphere-wrapper .spoke-13 .dot { animation-delay: 0.6s; }
+.sphere-wrapper .spoke-14 .dot { animation-delay: 0.65s; }
+.sphere-wrapper .spoke-15 .dot { animation-delay: 0.7s; }
+.sphere-wrapper .spoke-16 .dot { animation-delay: 0.75s; }
+.sphere-wrapper .spoke-17 .dot { animation-delay: 0.8s; }
+.sphere-wrapper .spoke-18 .dot { animation-delay: 0.85s; }
+.sphere-wrapper .spoke-19 .dot { animation-delay: 0.9s; }
+.sphere-wrapper .spoke-20 .dot { animation-delay: 0.95s; }
+.sphere-wrapper .spoke-21 .dot { animation-delay: 0.5s; }
+.sphere-wrapper .spoke-22 .dot { animation-delay: 0.45s; }
+.sphere-wrapper .spoke-23 .dot { animation-delay: 0.4s; }
+.sphere-wrapper .spoke-24 .dot { animation-delay: 0.35s; }
+.sphere-wrapper .spoke-25 .dot { animation-delay: 0.3s; }
+.sphere-wrapper .spoke-26 .dot { animation-delay: 0.25s; }
+.sphere-wrapper .spoke-27 .dot { animation-delay: 0.2s; }
+.sphere-wrapper .spoke-28 .dot { animation-delay: 0.15s; }
+.sphere-wrapper .spoke-29 .dot { animation-delay: 0.1s; }
+.sphere-wrapper .spoke-30 .dot { animation-delay: 0.05s; }
+.sphere-wrapper .spoke-31 .dot { animation-delay: 0s; }
+.sphere-wrapper .spoke-32 .dot { animation-delay: 0.08s; }
+.sphere-wrapper .spoke-33 .dot { animation-delay: 0.16s; }
+.sphere-wrapper .spoke-34 .dot { animation-delay: 0.24s; }
+.sphere-wrapper .spoke-35 .dot { animation-delay: 0.32s; }
+.sphere-wrapper .spoke-36 .dot { animation-delay: 0.4s; }
+
+@keyframes sphere-rotate3d {
+  0% { transform: rotate3d(1, 1, 1, 0deg); }
+  25% { transform: rotate3d(1, 1, 1, 90deg); }
+  50% { transform: rotate3d(1, 1, 1, 180deg); }
+  75% { transform: rotate3d(1, 1, 1, 270deg); }
+  100% { transform: rotate3d(1, 1, 1, 360deg); }
+}
+
+@keyframes sphere-pulsate {
+  0% { transform: rotateX(90deg) scale(0.35) translateZ(14px); }
+  100% { transform: rotateX(90deg) scale(1) translateZ(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sphere-wrapper {
+    animation: none;
+  }
+  .sphere-wrapper .dot {
+    animation: none;
+  }
+}

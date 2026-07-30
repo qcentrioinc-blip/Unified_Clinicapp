@@ -47,20 +47,19 @@ const FeaturePoint: React.FC<FeaturePointProps> = ({ role }) => {
           </H2>
         </div>
 
-        <div className="flex flex-col lg:flex-row lg:space-x-20 lg:items-stretch items-start">
+        <div className="flex flex-col xl:flex-row xl:space-x-20 xl:items-stretch items-start">
           
           {/* Image */}
-          <div className="lg:w-1/2 w-full mb-10 lg:mb-0">
+          <div className="xl:w-1/2 w-full mb-10 xl:mb-0">
             <img
               src={content.heroImage}
               alt="Feature visual"
-              className="w-full h-auto object-cover rounded-2xl shadow-2xl"
-              style={{ aspectRatio: '1 / 1' }}
+              className="w-full h-[220px] sm:h-[260px] md:h-[300px] xl:h-auto object-cover rounded-2xl shadow-2xl xl:aspect-square"
             />
           </div>
 
           {/* Feature List */}
-          <div className="lg:w-1/2 w-full flex flex-col justify-between">
+          <div className="xl:w-1/2 w-full flex flex-col justify-between">
             {content.features.map(item => (
               <FeatureItemCard key={item.id} {...item} />
             ))}

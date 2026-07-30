@@ -103,19 +103,19 @@ const GridSec = () => {
           initial="hidden"
           animate={isInView ? "visible" : "hidden"}
           variants={gridVariants}
-          className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8"
+          className="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-4 lg:gap-6 xl:gap-8"
         >
           {cards.map((card, index) => (
             <motion.div
               key={index}
               variants={cardVariants}
-              className="relative border border-gray-100 bg-[#F9F9F9]"
+              className="relative min-w-0 border border-gray-100 bg-[#F9F9F9]"
             >
               {/* Top Border */}
               <div className="absolute top-0 left-0 right-0 h-2 bg-[#009565]" />
               
               {/* Content */}
-              <div className="p-8 mt-2">
+              <div className="p-5 md:p-5 lg:p-6 xl:p-8 mt-2">
                 <img 
                   src={card.icon} 
                   alt={card.title} 

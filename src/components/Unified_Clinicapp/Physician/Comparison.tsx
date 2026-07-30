@@ -44,14 +44,14 @@ const Comparison = () => {
         </div>
 
         {/* Comparison Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-y-20">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-y-20">
           {/* Left Column */}
           <div className=" rounded-xl">
             {/* Icon Circle */}
             <div className="w-full rounded-xl mb-6">
               <HoverExpandImage
-              src="/EHR-PMS/Physician/img1.webp"
-              className="h-48 md:h-56 lg:h-72"
+              src="/EHR-PMS/Physician/img1.jpg"
+              className="h-48 md:h-72"
               />
             </div>
 
@@ -90,8 +90,8 @@ const Comparison = () => {
             {/* Icon Circle */}
             <div className="w-full rounded-xl mb-6">
               <HoverExpandImage
-              src="/EHR-PMS/Physician/img2.webp"
-              className="h-48 md:h-56 lg:h-72"
+              src="/EHR-PMS/Physician/img2.jpg"
+              className="h-48 md:h-72"
               />
             </div>
               <div className="xl:pl-2">

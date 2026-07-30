@@ -11,6 +11,7 @@ const BuiltForMenu = lazy(() => import("./BuiltForMenu"));
 const EHRNavbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement | null>(null);
+  const hamburgerRef = useRef<HTMLButtonElement | null>(null);
   const [megaMenuOpen, setMegaMenuOpen] = useState(false);
   const [megaMenuBuiltFor, setMegaMenuBuiltFor] = useState(false);
   const [mobileDropdown, setMobileDropdown] = useState<null | "products" | "resources" | "builtfor">(null);
@@ -95,7 +96,12 @@ const EHRNavbar = () => {
     img.src = "/BuiltFor/ClinicsEHR.webp";
   };
 
-  const handleToggleMenu = () => setMenuOpen(!menuOpen);
+  const handleToggleMenu = () => {
+    setMenuOpen((prev) => {
+      if (prev) setMobileDropdown(null);
+      return !prev;
+    });
+  };
 
   const base = "";
   const navItems = [
@@ -145,8 +151,12 @@ const EHRNavbar = () => {
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
-      if (menuRef.current && !menuRef.current.contains(e.target as Node)) {
+      const target = e.target as Node;
+      // Ignore clicks on the hamburger/X — it handles open/close itself
+      if (hamburgerRef.current?.contains(target)) return;
+      if (menuRef.current && !menuRef.current.contains(target)) {
         setMenuOpen(false);
+        setMobileDropdown(null);
       }
     };
     if (menuOpen) document.addEventListener("mousedown", handleClickOutside);
@@ -256,11 +266,14 @@ const EHRNavbar = () => {
         </div>
       </nav>
 
-      {/* Mobile hamburger (no top logo bar) */}
+      {/* Mobile hamburger / close X */}
       <button
+        ref={hamburgerRef}
+        type="button"
         className="lg:hidden fixed top-4 right-4 z-[9999] flex flex-col justify-center items-center gap-[6px] w-10 h-10 bg-white/95 backdrop-blur-xl border border-black/6 shadow-[0_8px_40px_rgba(15,23,42,0.12)] rounded-full"
         onClick={handleToggleMenu}
-        aria-label="Toggle menu"
+        aria-label={menuOpen ? "Close menu" : "Open menu"}
+        aria-expanded={menuOpen}
       >
         <span className={`block w-5 h-[2px] bg-black rounded transition-all duration-300 ${menuOpen ? "rotate-45 translate-y-[8px]" : ""}`} />
         <span className={`block w-5 h-[2px] bg-black rounded transition-all duration-300 ${menuOpen ? "opacity-0" : ""}`} />

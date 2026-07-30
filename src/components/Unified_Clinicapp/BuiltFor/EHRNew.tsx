@@ -311,11 +311,11 @@ const EHRNew = () => {
         </H2>
 
         {/* Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-4 lg:gap-6 xl:gap-8">
           {cards.map((card, index) => (
             <div
               key={index}
-              className="relative border
+              className="relative min-w-0 border
     border-gray-200  transition duration-300 overflow-hidden"
               style={{
               }}
@@ -324,7 +324,7 @@ const EHRNew = () => {
               <div
                 className="h-2 bg-[#009565]"
               />
-              <div className="p-6">
+              <div className="p-5 md:p-5 lg:p-6">
                 <img src={card.icon} alt={card.title} className="w-12 h-12 mb-6" />
                 <H3
                   className=" mb-2"

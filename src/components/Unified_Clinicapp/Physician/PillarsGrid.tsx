@@ -51,11 +51,11 @@ const PillarsGrid = () => {
 
         {/* Pillars Grid */}
         <div ref={sectionRef} className="relative">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             {card.map((item, index) => (
               <div
                 key={index}
-                className="relative flex flex-col space-y-4 lg:min-h-[200px]"
+                className="relative flex flex-col space-y-4 md:min-h-[200px]"
               >
                 <img
                   src={item.image}
@@ -73,7 +73,7 @@ const PillarsGrid = () => {
 
                 {index !== 2 && (
                   <div
-                    className="absolute top-0 right-0 w-[2px] bg-[#00AA72] hidden lg:block"
+                    className="absolute top-0 right-0 w-[2px] bg-[#00AA72] hidden md:block"
                     style={{
                       height: isVisible ? "90%" : "0",
                       transition: "height 2s ease-out",

@@ -1,33 +1,25 @@
-import Overview from "../Admin/Overview"
+import Overview from "./Overview"
 import FeaturePoint from "../Admin/FeaturePoint"
-import FeatureHighlights from "../Nurse/FeatureHighlights"
-import InformationGrid from "../Nurse/InformationGrid"
  
-import Benefits from "./Benefits"
 import FeatureGrid from "./FeatureGrid"
- 
+import SectorGlobeGrid from "./SectorGlobeGrid"
 
 import HeroSec from "./HeroSec"
-import Keywords from "./Keywords"
-// import PointsSec from "./PointsSec"
+import Benefits from "./Benefits"
+import Pillar from "./Pillar"
 
 export const InsuranceCoordinator = () => {
   return (
     <div>
         
         <HeroSec />
-        <FeatureHighlights />
+        <Pillar/>
         <Benefits />
-        {/* <FeatureShowcase /> */}
-        
-        {/* <PointsSec/> */}
       <FeatureGrid/>
-      <Keywords/>
-      <Overview/>
-      <InformationGrid/>
+      <SectorGlobeGrid />
+      <Overview/> 
        <FeaturePoint role="insuranceCoordinator" />
 
-        {/* <FeaturePointInsuranceCoordinator /> */}
         
     </div>
   )
